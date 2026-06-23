@@ -24,3 +24,9 @@ npm run analyze
 ```
 
 Після `npm run build` готова сторінка лежить у папці `dist`.
+
+## Посилання
+
+- GitHub Pages: https://denchuhuiev-lgtm.github.io/home-work-35-webpack-mastery/
+- Код у репозиторії: https://github.com/denchuhuiev-lgtm/home-work-35-webpack-mastery
+- Analyzer report: https://denchuhuiev-lgtm.github.io/home-work-35-webpack-mastery/dist/report.html
